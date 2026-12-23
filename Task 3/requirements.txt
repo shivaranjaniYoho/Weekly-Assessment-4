@@ -1,0 +1,6 @@
+
+ollama
+pydantic
+pypdf
+email-validator
+reportlab
