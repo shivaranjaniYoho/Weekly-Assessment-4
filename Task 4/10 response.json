@@ -1,0 +1,94 @@
+{
+  "results": [
+    {
+      "question": "How do I reset my password?",
+      "answer": "Users can reset their password by clicking the Forgot Password option on the login page.",
+      "sources": [
+        {
+          "page": 1
+        }
+      ]
+    },
+    {
+      "question": "What should I do if I cannot log in?",
+      "answer": "If you cannot log in, you should try using your registered email address and password to log in. If you have forgotten your password, you can reset it by clicking the Forgot Password option on the login page.",
+      "sources": [
+        {
+          "page": 1
+        }
+      ]
+    },
+    {
+      "question": "How can I access the ABC Software platform?",
+      "answer": "To access the ABC Software platform, you can log in using your registered email address and password. If you have forgotten your password, you can reset it by clicking the \"Forgot Password\" option on the login page.",
+      "sources": [
+        {
+          "page": 1
+        }
+      ]
+    },
+    {
+      "question": "What should I do if I forget my login details?",
+      "answer": "If you forget your login details, you can reset your password by clicking the Forgot Password option on the login page.",
+      "sources": [
+        {
+          "page": 1
+        }
+      ]
+    },
+    {
+      "question": "Where can I find help with account access?",
+      "answer": "Users can contact support through support@abcsoftware.com for help with account access.",
+      "sources": [
+        {
+          "page": 1
+        }
+      ]
+    },
+    {
+      "question": "What is the password reset option used for?",
+      "answer": "The password reset option is used to reset a user's password.",
+      "sources": [
+        {
+          "page": 1
+        }
+      ]
+    },
+    {
+      "question": "What is the CEO's favourite food?",
+      "answer": "I don't know.",
+      "sources": [
+        {
+          "page": 1
+        }
+      ]
+    },
+    {
+      "question": "How old is the company founder?",
+      "answer": "I don't know.",
+      "sources": [
+        {
+          "page": 1
+        }
+      ]
+    },
+    {
+      "question": "How many employees work at the company?",
+      "answer": "I don't know.",
+      "sources": [
+        {
+          "page": 1
+        }
+      ]
+    },
+    {
+      "question": "What is the company's annual profit?",
+      "answer": "I don't know.",
+      "sources": [
+        {
+          "page": 1
+        }
+      ]
+    }
+  ]
+}
